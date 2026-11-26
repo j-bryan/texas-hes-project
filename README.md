@@ -1,4 +1,17 @@
-# A nuclear hybrid energy system to replace fossil fuel energy sources in Texas -- A course project
-Authors: Jacob Bryan, Aiden Meek
+# A Nuclear Hybrid Energy System for Texas
 
-This was a course project for Hybrid Energy Systems (MAE 5450) at Utah State University. Our goal was to design a hybrid energy system consisting of nuclear, wind, solar, and hydrogen power which could replace the coal and natural gas energy, which currently account for about 64% of electricity generation in Texas. We also took the opportunity to dip our feet in Modelica and Dymola for energy system modeling with this project.
+**Course project · MAE 5450, Hybrid Energy Systems · Utah State University**
+
+**Authors:** Jacob Bryan and Aiden Meek
+
+## Overview
+
+This project explores a hybrid energy system that combines nuclear, wind, solar, and hydrogen power to replace coal and natural gas generation in Texas. At the time of the project, coal and natural gas together accounted for about 64% of the state's electricity generation.
+
+We also used the project to explore energy system modeling with Modelica and Dymola.
+
+## Publication
+
+The project resulted in a publication in the *International Journal of Hydrogen Energy*:
+
+[View the publication](https://doi.org/10.1016/j.ijhydene.2023.03.135) · DOI: [10.1016/j.ijhydene.2023.03.135](https://doi.org/10.1016/j.ijhydene.2023.03.135)
